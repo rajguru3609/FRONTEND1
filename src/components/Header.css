@@ -1,0 +1,162 @@
+.jersey-10-regular {
+  font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lobster-two-regular {
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.edu-nsw-act-cursive-1 {
+  font-family: "Edu NSW ACT Cursive", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.header-container {
+    padding: 10px 20px;
+    background-color: #A0A7B3;
+    border-bottom: 3px solid white;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+}
+
+.cat-container {
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+    padding: 1px 20px;
+    height: 35px;
+}
+
+.mt-3 {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.search {
+    margin-left: 80px;
+    outline: none;
+    padding-left: 20px;
+    width: 400px;
+    height: 44px;
+    border: 2px solid #001333;
+    border-radius: 4px 0 0 4px;
+    font-size: 15px;
+}
+
+.search-btn {
+    height: 44px;
+    width: 50px;
+    background-color: #001333;
+    color: azure;
+    border-radius: 0 4px 4px 0;
+    outline: none;
+    border: 0;
+    font-weight: 600;
+    text-shadow: 0 0 1px white;
+}
+
+.logout-btn {
+    height: 35px;
+    width: 100%;
+    background-color: #f2f2f2d2;
+    color: #001333;
+    opacity: 0.8;
+    border-radius: 4px;
+    outline: none;
+    border: 0;
+    padding: 1px 10px;
+    font-weight: 600;
+    margin-right: 10px;
+    transition: all 0.25s ease-in-out;
+}
+
+.logout-btn:hover {
+    background-color: #cfcfcfe6;
+    text-shadow: 0 0 1px white;
+    cursor: pointer;
+}
+
+.category {
+    color: rgba(0, 47, 52, 1);
+    padding: 7px;
+    cursor: pointer;
+    transition: all 0.25s ease-in-out;
+}
+
+.category:hover {
+    cursor: pointer;
+    text-shadow: 0 0 5px gray;
+}
+
+.dp {
+    width: 200px;
+}
+
+/* ── Laptop (≤1024px) ── */
+@media (max-width: 1024px) {
+    .search {
+        margin-left: 30px;
+        width: 260px;
+    }
+
+    .header-container {
+        padding: 10px 14px;
+    }
+}
+
+/* ── Mobile (≤576px) ── */
+@media (max-width: 576px) {
+    .header-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 10px 12px;
+    }
+
+    .header {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    /* Hide the Home link text to save space, or keep it — your choice */
+    .edu-nsw-act-cursive-1 {
+        font-size: 18px;
+    }
+
+    .search {
+        margin-left: 0;
+        width: calc(100% - 54px); /* full width minus search button */
+        flex: 1;
+    }
+
+    .search-btn {
+        width: 44px;
+    }
+
+    /* Avatar sits to the right on its own row */
+    .header-container > div:last-child {
+        position: absolute;
+        top: 10px;
+        right: 12px;
+    }
+
+    /* Dropdown overlay becomes full-width on mobile */
+    .dp {
+        width: 160px !important;
+    }
+
+    .cat-container {
+        height: auto;
+        padding: 4px 12px;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
